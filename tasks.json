@@ -1,0 +1,14 @@
+[
+    {
+        "title": "Enviar relatório financeiro",
+        "description": "Relatório do mês",
+        "execution_date": "2026-03-04",
+        "reminder_days_before": 1
+    },
+    {
+        "title": "Reunião com equipe",
+        "description": "Planejamento semanal",
+        "execution_date": "2026-03-05",
+        "reminder_days_before": 2
+    }
+]
